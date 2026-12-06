@@ -1,0 +1,4 @@
+FastAPI is a modern, fast web framework for building APIs with Python.
+ChromaDB is an open-source vector database used to store text embeddings for AI apps.
+RAG stands for Retrieval-Augmented Generation, which helps LLMs answer from your own documents.
+Tiruchirappalli is a major educational hub in Tamil Nadu with famous colleges.
